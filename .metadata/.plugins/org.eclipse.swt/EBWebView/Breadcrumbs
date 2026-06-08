@@ -1,160 +1,3 @@
-1:22:43 Microsoft.Shutdown.TabStripModel.CloseTabs
-1:22:43 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-1:22:43 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-1:22:43 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-1:22:43 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-1:22:43 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-1:22:43 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-1:22:43 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
-1:22:43 Tab73 RenderProcessGone
-1:22:43 Microsoft.UnloadController.ClearUnloadState
-1:22:43 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-1:22:43 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-1:22:43 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-1:22:43 Microsoft.UnloadController.ClearUnloadState
-1:22:43 Browser73 Close Tab73 at 0
-1:22:43 Tab73 WebContentsDestroyed
-1:22:43 Microsoft.UnloadController.TabStripEmpty
-1:22:43 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-1:22:43 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:22:43 Microsoft.Shutdown.OnWindowClosing
-1:22:43 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-1:22:43 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:22:43 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-1:22:43 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-1:22:43 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-1:22:43 Widget Closed: BrowserWidget
-1:22:43 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-1:22:43 Microsoft.Shutdown.OnWindowClosing
-1:22:43 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-1:22:43 Microsoft.Browser_Removed
-1:24:52 Microsoft.NewBrowser_Popup
-1:24:52 Microsoft.BrowserList.AddBrowser
-1:24:52 Browser74 Insert active Tab74 at 0
-1:24:52 Tab74 StartNav230 #auto_toplevel
-1:24:52 Tab74 StartNav231 #typed
-1:24:52 Tab74 StartNav232 #typed
-1:24:52 Tab74 FinishNav230
-1:24:52 Tab74 PageLoad
-1:24:52 Tab74 FinishNav231
-1:24:52 Tab74 PageLoad
-1:24:52 Tab74 FinishNav232
-1:24:52 Tab74 PageLoad
-1:25:01 Tab74 StartNav233 #typed
-1:25:01 Tab74 FinishNav233
-1:25:01 Tab74 PageLoad
-1:25:24 Tab74 StartNav234 #typed
-1:25:24 Tab74 FinishNav234
-1:25:24 Tab74 PageLoad
-1:26:23 Tab74 StartNav235 #typed
-1:26:23 Tab74 FinishNav235
-1:26:23 Tab74 PageLoad
-1:26:26 Tab74 StartNav236 #typed
-1:26:26 Tab74 FinishNav236
-1:26:26 Tab74 PageLoad
-1:26:37 Tab74 StartNav237 #typed
-1:26:37 Tab74 FinishNav237
-1:26:37 Tab74 PageLoad
-1:27:17 Tab74 StartNav238 #typed
-1:27:17 Tab74 FinishNav238
-1:27:17 Tab74 PageLoad
-1:27:18 Tab74 StartNav239 #typed
-1:27:18 Tab74 FinishNav239
-1:27:18 Tab74 PageLoad
-1:27:41 Tab74 StartNav240 #typed
-1:27:41 Tab74 FinishNav240
-1:27:41 Tab74 PageLoad
-1:31:59 Tab74 StartNav241 #typed
-1:31:59 Tab74 FinishNav241
-1:31:59 Tab74 PageLoad
-1:32:53 Tab74 StartNav242 #typed
-1:32:53 Tab74 FinishNav242
-1:32:53 Tab74 PageLoad
-1:33:01 Tab74 StartNav243 #typed
-1:33:01 Tab74 FinishNav243
-1:33:01 Tab74 PageLoad
-1:33:10 Tab74 StartNav244 #typed
-1:33:10 Tab74 FinishNav244
-1:33:10 Tab74 PageLoad
-1:33:16 Tab74 StartNav245 #typed
-1:33:16 Tab74 FinishNav245
-1:33:16 Tab74 PageLoad
-1:33:44 Tab74 StartNav246 #typed
-1:33:44 Tab74 FinishNav246
-1:33:44 Tab74 PageLoad
-1:33:56 Tab74 StartNav247 #typed
-1:33:56 Tab74 FinishNav247
-1:33:56 Tab74 PageLoad
-1:33:58 Tab74 StartNav248 #typed
-1:33:58 Tab74 FinishNav248
-1:33:58 Tab74 PageLoad
-1:34:04 Tab74 StartNav249 #typed
-1:34:04 Tab74 FinishNav249
-1:34:04 Tab74 PageLoad
-1:34:09 Tab74 StartNav250 #typed
-1:34:09 Tab74 FinishNav250
-1:34:09 Tab74 PageLoad
-1:34:12 Tab74 StartNav251 #typed
-1:34:12 Tab74 FinishNav251
-1:34:12 Tab74 PageLoad
-1:34:19 Tab74 StartNav252 #typed
-1:34:19 Tab74 FinishNav252
-1:34:19 Tab74 PageLoad
-1:34:22 Tab74 StartNav253 #typed
-1:34:22 Tab74 FinishNav253
-1:34:22 Tab74 PageLoad
-1:34:27 Tab74 StartNav254 #typed
-1:34:27 Tab74 FinishNav254
-1:34:27 Tab74 PageLoad
-1:34:30 Tab74 StartNav255 #typed
-1:34:30 Tab74 FinishNav255
-1:34:30 Tab74 PageLoad
-1:34:42 Tab74 StartNav256 #typed
-1:34:42 Tab74 FinishNav256
-1:34:42 Tab74 PageLoad
-1:34:47 Tab74 StartNav257 #typed
-1:34:47 Tab74 FinishNav257
-1:34:47 Tab74 PageLoad
-1:35:02 Tab74 StartNav258 #typed
-1:35:02 Tab74 FinishNav258
-1:35:02 Tab74 PageLoad
-1:38:57 Tab74 StartNav259 #typed
-1:38:57 Tab74 FinishNav259
-1:38:57 Tab74 PageLoad
-1:39:02 Tab74 StartNav260 #typed
-1:39:02 Tab74 FinishNav260
-1:39:02 Tab74 PageLoad
-1:39:06 Tab74 StartNav261 #typed
-1:39:06 Tab74 FinishNav261
-1:39:06 Tab74 PageLoad
-1:39:07 Tab74 StartNav262 #typed
-1:39:07 Tab74 FinishNav262
-1:39:07 Tab74 PageLoad
-1:39:07 Tab74 StartNav263 #typed
-1:39:07 Tab74 FinishNav263
-1:39:07 Tab74 PageLoad
-1:39:10 Tab74 StartNav264 #typed
-1:39:10 Tab74 FinishNav264
-1:39:10 Tab74 PageLoad
-1:39:30 Tab74 StartNav265 #typed
-1:39:30 Tab74 FinishNav265
-1:39:30 Tab74 PageLoad
-1:39:41 Tab74 StartNav266 #typed
-1:39:41 Tab74 FinishNav266
-1:39:41 Tab74 PageLoad
-1:39:47 Tab74 StartNav267 #typed
-1:39:47 Tab74 FinishNav267
-1:39:47 Tab74 PageLoad
-1:39:49 Tab74 StartNav268 #typed
-1:39:49 Tab74 FinishNav268
-1:39:49 Tab74 PageLoad
-1:39:50 Tab74 StartNav269 #typed
-1:39:50 Tab74 FinishNav269
-1:39:50 Tab74 PageLoad
-1:39:51 Tab74 StartNav270 #typed
-1:39:51 Tab74 FinishNav270
-1:39:51 Tab74 PageLoad
-1:39:55 Tab74 StartNav271 #typed
 1:39:55 Tab74 FinishNav271
 1:39:55 Tab74 PageLoad
 1:39:58 Tab74 StartNav272 #typed
@@ -173,3 +16,16 @@
 1:40:04 Tab74 FinishNav276
 1:40:04 Tab74 PageLoad
 1:40:42 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Startup
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
+0:00:00 Microsoft.NewBrowser_Popup
+0:00:00 Microsoft.BrowserList.AddBrowser
+0:00:00 Browser1 Insert active Tab1 at 0
+0:00:00 Tab1 StartNav1 #auto_toplevel
+0:00:00 Tab1 StartNav2 #typed
+0:00:00 Tab1 FinishNav1
+0:00:00 Tab1 PageLoad
+0:00:00 Tab1 FinishNav2
+0:00:03 Tab1 PageLoad
+0:00:24 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
